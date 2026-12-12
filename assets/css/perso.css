@@ -1,0 +1,376 @@
+/* Vidéo de présentation (page d'accueil) */
+.video-presentation
+{
+display: block;
+width: 100%;
+max-width: 800px;
+margin: 0 auto;
+border-radius: 5px;
+}
+
+/* Carte Google Map et photo de l'IUT (page contact) */
+.carte-map iframe
+{
+width: 100%;
+height: 350px;
+border: 0;
+border-radius: 5px;
+}
+.photo-iut
+{
+display: block;
+width: 100%;
+border-radius: 5px;
+margin-bottom: 1.5em;
+}
+
+/* Images rondes des grandes sections : toujours des cercles parfaits */
+.wrapper.spotlight .image img
+{
+aspect-ratio: 1 / 1;
+object-fit: cover;
+object-position: 50% 25%;
+}
+
+/* Cartes du parcours et du portfolio : images toutes de la même hauteur */
+.features article .image img
+{
+height: 14em;
+object-fit: cover;
+}
+
+/* ===== THÈME « EMBARQUEMENT » =====
+   Mêmes couleurs que ma vidéo de présentation :
+   bleu nuit #0b1530 (le ciel de nuit), jaune #ffcf33 (les panneaux d'aéroport),
+   bleu ciel #9fd0ff (le ciel de jour). La structure du template ne change pas. */
+
+/* Polices enregistrées dans assets/webfonts */
+@font-face
+{
+font-family: "Big Shoulders Display";
+font-weight: 800;
+src: url("../webfonts/big-shoulders-display-latin-800-normal.woff2") format("woff2");
+}
+@font-face
+{
+font-family: "Big Shoulders Display";
+font-weight: 900;
+src: url("../webfonts/big-shoulders-display-latin-900-normal.woff2") format("woff2");
+}
+@font-face
+{
+font-family: "Manrope";
+font-weight: 400;
+src: url("../webfonts/manrope-latin-400-normal.woff2") format("woff2");
+}
+@font-face
+{
+font-family: "Manrope";
+font-weight: 600;
+src: url("../webfonts/manrope-latin-600-normal.woff2") format("woff2");
+}
+@font-face
+{
+font-family: "Manrope";
+font-weight: 800;
+src: url("../webfonts/manrope-latin-800-normal.woff2") format("woff2");
+}
+
+@font-face
+{
+font-family: "Playfair Display";
+font-weight: 700;
+src: url("../webfonts/playfair-display-latin-700-normal.woff2") format("woff2");
+}
+@font-face
+{
+font-family: "Playfair Display";
+font-weight: 800;
+src: url("../webfonts/playfair-display-latin-800-normal.woff2") format("woff2");
+}
+
+/* Texte */
+body, input, select, textarea
+{
+font-family: "Manrope", "Source Sans Pro", Helvetica, sans-serif;
+}
+h1, h2, h3, h4, h5, h6
+{
+font-family: "Playfair Display", Georgia, serif;
+font-weight: 700;
+letter-spacing: 0.03em;
+}
+/* Petits titres : police d'origine */
+h3, h4, h5, h6
+{
+font-family: "Big Shoulders Display", Raleway, Helvetica, sans-serif;
+font-weight: 800;
+letter-spacing: 0.08em;
+}
+h2.major, h3.major
+{
+border-bottom-color: rgba(255, 207, 51, 0.55);
+}
+a
+{
+border-bottom-color: rgba(255, 207, 51, 0.6);
+}
+a:hover
+{
+color: #ffcf33 !important;
+border-bottom-color: transparent;
+}
+strong, b
+{
+color: #ffcf33;
+}
+
+/* Fonds : bandeau, en-têtes de page et pied de page */
+body
+{
+background-color: #0b1530;
+background-image: linear-gradient(to top, rgba(11, 21, 48, 0.86), rgba(11, 21, 48, 0.86)), url("../../images/bg.jpg");
+}
+#banner, #wrapper > header, #footer
+{
+background-color: #0b1530;
+background-image: radial-gradient(900px 500px at 85% 0%, rgba(40, 80, 170, 0.55), transparent 70%), linear-gradient(to top, rgba(11, 21, 48, 0.88), rgba(11, 21, 48, 0.88)), url("../../images/bg.jpg");
+}
+#banner h2
+{
+font-size: 3.2em;
+font-weight: 800;
+letter-spacing: 0.02em;
+}
+#banner p, #wrapper > header p
+{
+color: #9fd0ff;
+}
+
+/* Barre du haut et menu */
+#header
+{
+background-color: rgba(11, 21, 48, 0.95);
+}
+#header h1 a
+{
+color: #ffcf33;
+}
+#menu
+{
+background: rgba(11, 21, 48, 0.85);
+}
+#menu .inner
+{
+background: #142a5c;
+}
+#menu .links li a:hover
+{
+background: #1b3470;
+}
+
+/* Boutons et liens fléchés */
+.button.primary, input[type="submit"].primary
+{
+background-color: #ffcf33;
+color: #0b1530 !important;
+}
+.button.primary:hover
+{
+background-color: #ffd95c;
+}
+.button.primary:active
+{
+background-color: #e6b820;
+}
+.button:hover
+{
+box-shadow: inset 0 0 0 2px #ffcf33;
+}
+a.special:not(.button):before
+{
+border-color: rgba(255, 207, 51, 0.7);
+color: #ffcf33;
+}
+
+/* Cartes du parcours et du portfolio */
+.features article
+{
+background-color: #16234a;
+box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+.features article .image img
+{
+transition: transform 0.4s ease;
+}
+.features article:hover .image img
+{
+transform: scale(1.04);
+}
+.features article .image
+{
+overflow: hidden;
+}
+
+/* Contour jaune des images rondes */
+.wrapper.spotlight .image
+{
+box-shadow: 0 0 0 4px rgba(255, 207, 51, 0.85);
+}
+
+/* Couleurs des sections */
+.wrapper
+{
+background-color: #0b1530;
+}
+.wrapper:before, .wrapper:after
+{
+background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,100 100,0 100,100' style='fill:%230b1530%3B' /%3E%3C/svg%3E");
+}
+.wrapper:before
+{
+box-shadow: inset 0 -1px 0 0 #0b1530, 0 1px 0 0 #0b1530;
+}
+.wrapper:after
+{
+box-shadow: inset 0 -1px 0 0 #0b1530, 0 1px 0 0 #0b1530;
+}
+.wrapper.style2
+{
+background-color: #101d3d;
+}
+.wrapper.style2:before, .wrapper.style2:after
+{
+background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,100 100,0 100,100' style='fill:%23101d3d%3B' /%3E%3C/svg%3E");
+}
+.wrapper.style2:before
+{
+box-shadow: inset 0 -1px 0 0 #101d3d, 0 1px 0 0 #101d3d;
+}
+.wrapper.style2:after
+{
+box-shadow: inset 0 -1px 0 0 #101d3d, 0 1px 0 0 #101d3d;
+}
+.wrapper.style5
+{
+background-color: #0f1c3b;
+}
+.wrapper.style5:before, .wrapper.style5:after
+{
+background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,100 100,0 100,100' style='fill:%230f1c3b%3B' /%3E%3C/svg%3E");
+}
+.wrapper.style5:before
+{
+box-shadow: inset 0 -1px 0 0 #0f1c3b, 0 1px 0 0 #0f1c3b;
+}
+.wrapper.style5:after
+{
+box-shadow: inset 0 -1px 0 0 #0f1c3b, 0 1px 0 0 #0f1c3b;
+}
+.wrapper.spotlight
+{
+background-color: #142a5c;
+}
+.wrapper.spotlight:before, .wrapper.spotlight:after
+{
+background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,100 100,0 100,100' style='fill:%23142a5c%3B' /%3E%3C/svg%3E");
+}
+.wrapper.spotlight:before
+{
+box-shadow: inset 0 -1px 0 0 #142a5c, 0 1px 0 0 #142a5c;
+}
+.wrapper.spotlight:after
+{
+box-shadow: inset 0 -1px 0 0 #142a5c, 0 1px 0 0 #142a5c;
+}
+.wrapper.spotlight.style3
+{
+background-color: #1b3470;
+}
+.wrapper.spotlight.style3:before, .wrapper.spotlight.style3:after
+{
+background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,100 100,0 100,100' style='fill:%231b3470%3B' /%3E%3C/svg%3E");
+}
+.wrapper.spotlight.style3:before
+{
+box-shadow: inset 0 -1px 0 0 #1b3470, 0 1px 0 0 #1b3470;
+}
+.wrapper.spotlight.style3:after
+{
+box-shadow: inset 0 -1px 0 0 #1b3470, 0 1px 0 0 #1b3470;
+}
+.wrapper.spotlight.style4
+{
+background-color: #16295a;
+}
+.wrapper.spotlight.style4:before, .wrapper.spotlight.style4:after
+{
+background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpolygon points='0,100 100,0 100,100' style='fill:%2316295a%3B' /%3E%3C/svg%3E");
+}
+.wrapper.spotlight.style4:before
+{
+box-shadow: inset 0 -1px 0 0 #16295a, 0 1px 0 0 #16295a;
+}
+.wrapper.spotlight.style4:after
+{
+box-shadow: inset 0 -1px 0 0 #16295a, 0 1px 0 0 #16295a;
+}
+
+/* Coordonnées du pied de page */
+ul.contact li:before
+{
+color: #ffcf33;
+}
+
+/* ===== FORMES INSPIRÉES DE RHODE =====
+   Boutons en pilule, cartes et menu aux coins arrondis. */
+input[type="submit"], input[type="reset"], input[type="button"], button, .button
+{
+border-radius: 999px;
+}
+#header nav a[href="#menu"]
+{
+border-radius: 999px;
+box-shadow: inset 0 0 0 1px rgba(255, 207, 51, 0.6);
+}
+#menu .inner
+{
+border-radius: 18px;
+}
+.features article
+{
+border-radius: 18px;
+overflow: hidden;
+}
+.video-presentation, .carte-map iframe, .photo-iut
+{
+border-radius: 18px;
+}
+
+/* Paragraphes des grandes sections justifiés */
+.wrapper.spotlight .content p
+{
+text-align: justify;
+}
+
+/* Page Compétences : un peu d'air entre les blocs */
+.table-wrapper
+{
+margin-bottom: 2.5em;
+}
+.row ul.alt
+{
+margin-bottom: 2em;
+}
+.row h4
+{
+font-size: 1em;
+color: #ffcf33;
+margin-bottom: 0.6em;
+}
+
+/* GALERIE KINAÏ */
+.galerie-kinai .image.fit{margin-bottom:0.6em;}
+.galerie-kinai .image.fit img{aspect-ratio:4/3;object-fit:contain;background:#f3e7d6;border-radius:18px;transition:transform .3s ease;}
+.galerie-kinai .image.fit:hover img{transform:scale(1.03);}
+.galerie-kinai p{font-size:0.8em;text-align:center;margin-bottom:1.5em;color:#9fd0ff;}
